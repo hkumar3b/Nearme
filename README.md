@@ -20,7 +20,7 @@
 
 ## ⚖️ Legal & Licensing
 
-### **Copyright (c) 2026 Himanshu. All rights reserved.**
+### **Copyright (c) 2026 Himanshu. Kumar All rights reserved.**
 
 **All Rights Reserved.**
 
